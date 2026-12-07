@@ -2,7 +2,7 @@
 
 This repository holds the public Windows downloads of **Keepsake**. It does not hold any source code.
 
-Get Keepsake from the Keepsake page on [analyticalants.com](https://analyticalants.com), or from the latest release here.
+The Keepsake download is paused while we finish the next version.
 
 ## Before you open it
 
